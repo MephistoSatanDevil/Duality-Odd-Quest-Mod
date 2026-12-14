@@ -61,6 +61,11 @@ LANGUAGE ~English~
 		 ~english~
 		 ~imnesvale/lang/english/setup.tra~
 
+LANGUAGE ~Schinese~
+		 ~schinese~
+		 ~imnesvale/lang/english/setup.tra~
+		 ~imnesvale/lang/schinese/setup.tra~
+
 LANGUAGE ~Deutsch (Uebersetzung von BiG World Textpack German project)~
 		 ~german~
 		 ~imnesvale/lang/english/setup.tra~
